@@ -1,8 +1,7 @@
 
 # Ex. No. - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
 
-## DATE:
-01-12-2026
+## DATE:01-12-2026
 
 ## AIM:
 
@@ -71,11 +70,9 @@ Click on Save to Disk to save the sliced G-code file. Transfer the G-code file t
 - Y = 112.4 mm
 - Z = 127.4 mm
 
-## NAME:
+## NAME:Ashwin Kumaran P
 
-[Enter Your Name]
-
-## REGISTER NUMBER:
+## REGISTER NUMBER:26004251
 
 [Enter Your Register Number]
 
