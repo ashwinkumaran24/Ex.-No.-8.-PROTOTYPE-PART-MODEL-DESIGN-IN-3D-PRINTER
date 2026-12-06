@@ -41,19 +41,19 @@ Click on Save to Disk to save the sliced G-code file. Transfer the G-code file t
 
 ### 1. Model with Support Structures
 
-![Model with Supports](images/cura_supports_enabled.png)
+![Model with Supports](without_support.png)
 
 ### 2. Model without Support Structures
 
-![Model without Supports](images/cura_supports_disabled.png)
+![Model without Supports](screenshot2.png)
 
 ### 3. Layer Preview
 
-![Layer Preview](images/cura_layer_preview.png)
+![Layer Preview](screenshot3.png)
 
 ### 4. Final Sliced Model
 
-![Sliced Model](images/cura_final_model.png)
+![Sliced Model](screenshot4.png)
 
 ## OBSERVATION:
 
@@ -73,8 +73,6 @@ Click on Save to Disk to save the sliced G-code file. Transfer the G-code file t
 ## NAME:Ashwin Kumaran P
 
 ## REGISTER NUMBER:26004251
-
-[Enter Your Register Number]
 
 ## RESULT:
 
